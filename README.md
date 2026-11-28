@@ -1,25 +1,30 @@
-**Building trust in the digital age through software, cryptography, and clear communication.**
+# Matthew Stevens
 
-I build production-ready applications that solve complex problems at the intersection of AI, verifiable data, and user experience. Recently, I built and launched **[Verifieddit.com](https://verifieddit.com)**, a SaaS platform providing privacy-first media verification and AI-detection.
+**Principal Product Manager in Vienna. Cloud platforms, observability and AWS. OpenTelemetry, Terraform, EU-hosted SaaS.**
 
-I focus on writing resilient code, architecting scalable systems, and translating deep technical concepts into business value. 
+I direct [SanMarcSoft LLC](https://www.sanmarcsoft.com), a Vienna software company that builds content-provenance infrastructure on the C2PA standard. Generative AI made forgery cheap. I build the cryptography that lets anyone check where a picture or video came from.
 
-### ⚡ What I'm focused on right now:
-- 👀 **Engineering Trust:** Architecting blockchain and cryptographic solutions (like C2PA) to create verifiable digital provenance in an AI-generated world.
-- 🌱 **Deep Tech:** Expanding my systems-level expertise with **Rust** to build high-performance backend services and secure WebAssembly (WASM) modules.
-- 💞️ **Ecosystem Building:** I actively partner and collaborate on:
-  - **Developer Experience (DevEx):** Crafting world-class technical documentation for blockchain and complex software ecosystems.
-  - **Applied AI:** Pragmatic AI integrations that solve real business problems, not just hype.
-  - **Podcasting & Media:** Discussing the realities of building software, indie hacking, and technical strategy.
+### What I'm building
 
-### 📫 Let's talk business:
-If you need to verify digital media, build robust decentralized architectures, or need a technical partner who understands how to go from `git init` to actual revenue, let's connect.
+- **[Verifieddit](https://www.verifieddit.com)**: an official C2PA Conformant Validator, shipped as Chrome and Firefox extensions. Verification is free and runs on your own device.
 
+- **[Trusteddit](https://www.trusteddit.com)**: a certificate and signing service for C2PA Content Credentials.
+
+- **Observability for every service**, including an OpenTelemetry stack that traces each AI model call to the agent that made it.
+
+- **EU-sovereign hosting**: the platform runs on GDPR-compliant infrastructure in Germany.
+
+### Client work
+
+Since March 2025 I have led the rebuild of a US client's mobile app and its AWS backend, managed in Terraform. The app went from an MVP to a performant 2.0, and I built the AWS pipeline that ingests live aircraft telemetry and led the 2.0 launch. I am a named inventor on a provisional patent application for a new media format.
+
+### Before SanMarcSoft
+
+Head of Product Innovation and Product Management at omis 4.0, Head of IT at AstraZeneca Austria, SAP Plant Maintenance support at SAP Österreich, and seven years at Apple in Austin, Texas.
+
+### Get in touch
+
+- **LinkedIn:** [thematthewstevens](https://www.linkedin.com/in/thematthewstevens/)
+- **Writing:** [blog.matthewstevens.org](https://blog.matthewstevens.org)
+- **Company:** [sanmarcsoft.com](https://www.sanmarcsoft.com)
 - **Email:** info@sanmarcsoft.com
-- **Live Product:** [Verifieddit](https://verifieddit.com)
-- **Company:** [SanMarcSoft LLC](https://sanmarcsoft.com)
-
-<!---
-smsmatt/smsmatt is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
